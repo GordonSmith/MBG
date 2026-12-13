@@ -1,0 +1,36 @@
+@import "@fontsource-variable/inter";
+@import "@radix-ui/colors/olive-dark.css";
+@import "@radix-ui/colors/orange-dark.css";
+@import "@radix-ui/colors/grass-dark.css";
+@import "tailwindcss";
+
+/* Palette: Radix Colors (MIT) - olive neutrals, orange accent, grass secondary */
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, sans-serif;
+  --color-bg: var(--olive-1);
+  --color-surface: var(--olive-2);
+  --color-panel: var(--olive-3);
+  --color-panel-hover: var(--olive-4);
+  --color-line: var(--olive-6);
+  --color-line-strong: var(--olive-7);
+  --color-muted: var(--olive-11);
+  --color-fg: var(--olive-12);
+  --color-accent: var(--orange-9);
+  --color-accent-hover: var(--orange-10);
+  --color-accent-text: var(--orange-11);
+  --color-leaf: var(--grass-9);
+  --color-leaf-text: var(--grass-11);
+}
+
+@layer base {
+  html { @apply scroll-smooth bg-bg text-fg antialiased; }
+  body { @apply min-w-80 font-sans; }
+  button, summary, select { @apply cursor-pointer; }
+  button:disabled { @apply cursor-not-allowed; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-accent; }
+  model-viewer { @apply block h-80 w-full sm:h-96; --poster-color: transparent; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+}

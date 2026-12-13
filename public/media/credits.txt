@@ -1,0 +1,25 @@
+Open-licensed placeholder assets — not Mountain Bike Guy's work.
+
+sample-film.mp4
+Big Buck Bunny trailer. Unmodified video; filename changed from .m4v to .mp4.
+Source: https://download.blender.org/peach/trailer/trailer_iphone.m4v
+(c) copyright 2008, Blender Foundation / www.bigbuckbunny.org
+License: Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+Project license and attribution requirements: https://peach.blender.org/about/
+
+film-poster.jpg
+Big Buck Bunny "It's a trap" movie frame, resized, JPEG-converted and compressed.
+Source: https://peach.blender.org/wp-content/uploads/its-a-trap.png
+(c) copyright 2008, Blender Foundation / www.bigbuckbunny.org
+License: Creative Commons Attribution 3.0
+https://creativecommons.org/licenses/by/3.0/
+
+sample-model.glb and model-poster.jpg
+Toy Car by Guido Odendahl (initial model) and Eric Chadwick (extensions and
+scene composition), 2020. Model unmodified; preview resized and compressed.
+Interactive changes to materials happen only in the viewer.
+Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/ToyCar
+License: Creative Commons Zero 1.0 Universal (CC0)
+https://creativecommons.org/publicdomain/zero/1.0/
+https://github.com/KhronosGroup/glTF-Sample-Assets/blob/main/Models/ToyCar/LICENSE.md

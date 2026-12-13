@@ -1,0 +1,5 @@
+NAM demo: Test LSTM (lstm.nam), Steven Atkinson / Steve, NeuralAmpModelerCore.
+Source: https://github.com/sdatkinson/NeuralAmpModelerCore/blob/main/example_models/lstm.nam
+Model unmodified; renamed to demo.nam. MIT License, copyright 2023 Steven Atkinson.
+See LICENSE.txt in this directory for the complete upstream license.
+This is a small test model, not a production amp capture or MBG's work.
